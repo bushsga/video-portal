@@ -9,9 +9,9 @@ function AppContent() {
 
   // Bakery courses by Amislove
   const courses = [
-    { id: 1, title: "Introduction to Baking", instructor: "Amislove", price: "$29.99", description: "Start your baking journey with Amislove and learn the essentials." },
-    { id: 2, title: "Cakes & Pastries Masterclass", instructor: "Amislove", price: "$39.99", description: "Master the art of cakes and pastries with hands-on lessons." },
-    { id: 3, title: "Bread Making for Beginners", instructor: "Amislove", price: "$34.99", description: "Bake soft, delicious bread from scratch with Amislove’s guidance." },
+    { id: 1, title: "Introduction to Baking", instructor: "Abu jamal", price: "$29.99", description: "Start your baking journey with Abu jamal and learn the essentials." },
+    { id: 2, title: "Cakes & Pastries Masterclass", instructor: "Abu jamal", price: "$39.99", description: "Master the art of cakes and pastries with hands-on lessons." },
+    { id: 3, title: "Bread Making for Beginners", instructor: "Abu jamal", price: "$34.99", description: "Bake soft, delicious bread from scratch with Abu jamal guidance." },
   ];
 
   // Show Video Player if on that view
@@ -25,7 +25,7 @@ function AppContent() {
       {/* Header */}
       <header className="app-header">
         <div className="logo">
-          <span role="img" aria-label="bakery">🍞</span> Amislove Bakery Academy
+          <span role="img" aria-label="bakery">🍞</span> Abu jamal Bakery Academy
         </div>
         <div className="auth-actions">
           {!isAuthenticated ? (
@@ -45,8 +45,8 @@ function AppContent() {
 
       {/* Hero Section */}
       <section className="hero">
-        <h1>Unlock Your Baking Potential with Amislove</h1>
-        <p>Join our exclusive online bakery courses and learn from the best. Whether you’re a beginner or looking to master advanced recipes, Amislove’s step-by-step lessons will guide you to delicious results.</p>
+        <h1>Unlock Your Baking Potential with Abu jamal</h1>
+        <p>Join our exclusive online bakery courses and learn from the best. Whether you’re a beginner or looking to master advanced recipes, Abu jamal’s step-by-step lessons will guide you to delicious results.</p>
         {!isAuthenticated && (
           <button className="btn primary large" onClick={() => register()}>Get Started</button>
         )}

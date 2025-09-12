@@ -11,22 +11,22 @@ const VideoPlayer = () => {
   const videoCourses = [
     {
       id: 1,
-      title: "Introduction to Baking with Amislove",
-      description: "Discover the basics of baking and learn how to make delicious treats with Amislove.",
+      title: "Introduction to Baking with Abu jamal",
+      description: "Discover the basics of baking and learn how to make delicious treats with Abu jamal.",
       duration: "12:30",
       videoId: "dGcsHMXbSOA" // Replace with your actual YouTube video ID
     },
     {
       id: 2, 
       title: "Perfect Cakes & Pastries",
-      description: "Master the art of baking cakes and pastries with expert tips from Amislove.",
+      description: "Master the art of baking cakes and pastries with expert tips from Abu jamal.",
       duration: "18:45",
       videoId: "6ThXsUwLWvA" // Replace with your actual YouTube video ID
     },
     {
       id: 3,
       title: "Bread Making for Beginners", 
-      description: "Learn how to bake soft and tasty bread from scratch with Amislove.",
+      description: "Learn how to bake soft and tasty bread from scratch with Abu jamal.",
       duration: "15:20",
       videoId: "5XyBkF5KvrY" // Replace with your actual YouTube video ID
     }
@@ -55,7 +55,7 @@ const VideoPlayer = () => {
       }}>
         <div>
           <h1>Welcome back, {user.given_name}! 👋</h1>
-          <p style={{ color: '#666', margin: 0 }}>Continue learning with Amislove's bakery lessons</p>
+          <p style={{ color: '#666', margin: 0 }}>Continue learning with Abu jamal's bakery lessons</p>
         </div>
         <button 
           onClick={logout}
